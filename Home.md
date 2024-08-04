@@ -7,7 +7,7 @@ What can you do?
 
 ## Custom item tooltip border color.
 1. Create `data/immersive-toolitp/border/yourname.json`
-2. Input `namespace:item_id` what do you want to custom item.like this.
+2. Input the namespace and id what do you want to custom item.like this.
 ```json
 {
     "minecraft:iron_sword":4291559526

@@ -1,13 +1,13 @@
 # Welcome to the Immersive-Tooltip wiki!
 
 What can you do?
-- Custom item tooltip boder color.
+- Custom item tooltip border color.
 
 
 
 ## Custom item tooltip border color.
 1. Create `data/immersive-toolitp/border/yourname.json`
-2. Input the namespace and id what do you want to custom item.like this.
+2. Enter the namespace and id of the item you want to customize.Just like this.
 ```json
 {
     "minecraft:iron_sword":4291559526
